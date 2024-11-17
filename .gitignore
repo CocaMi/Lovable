@@ -13,14 +13,12 @@ build/
 *.egg
 
 # Virtual environments
-.env
 .env.sh
 venv/
 ENV/
 venv_test_installation/
 
 # IDE-specific files
-.vscode/
 .idea/
 
 # Compiled Python modules
@@ -96,3 +94,5 @@ gpt_engineer/benchmark/benchmarks/mbpp/dataset
 gpt_engineer/benchmark/minimal_bench_config.toml
 
 test.json
+config.bat
+node_modules
