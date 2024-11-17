@@ -25,6 +25,8 @@ Notes
 - When using the `azure_endpoint` parameter, provide the Azure OpenAI service endpoint URL.
 """
 
+import utils.transport
+import utils.session
 import difflib
 import json
 import logging
